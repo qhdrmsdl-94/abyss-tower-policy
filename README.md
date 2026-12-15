@@ -4,7 +4,16 @@ Google Play 등록용 개인정보처리방침 게시 페이지입니다.
 
 - 게시 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/
 - 개인정보처리방침: https://qhdrmsdl-94.github.io/abyss-tower-policy/privacy_policy.html
-- 원본 파일: `privacy_policy.html` (앱 작업 폴더의 `play-store-assets/privacy_policy.html`과 동일 내용)
+- 운영자: 봉근이(이봉위) · 문의: dkrlwmf123@gmail.com · 시행일: 2026년 12월 15일
 
-`index.html`은 루트 주소에서도 같은 방침이 보이도록 `privacy_policy.html`과 같은 내용을 둡니다.
-방침을 고칠 때는 두 파일을 함께 고쳐 커밋하면 게시 페이지가 자동으로 다시 배포됩니다.
+## 파일
+
+- `privacy_policy.html` — 개인정보처리방침 원본 (앱 작업 폴더의 `play-store-assets/privacy_policy.html`과 동일 내용)
+- `index.html` — 루트 주소용. `privacy_policy.html`과 같은 내용을 둡니다.
+- `.nojekyll` — Jekyll 처리 없이 파일을 그대로 게시
+
+## 배포 방식 (중요)
+
+GitHub Pages 게시 소스는 **`gh-pages` 브랜치 / (root)** 입니다. `gh-pages`에 푸시하면 몇 초 뒤 자동으로 다시 배포됩니다.
+`main` 브랜치는 사본이므로, 방침을 고칠 때는 `gh-pages`에 커밋하고 `main`에도 같은 내용을 반영해 주세요.
+(브랜치 이름이 나중에 헷갈리면 Settings → Pages에서 Source를 `main`으로 바꿔도 됩니다.)
