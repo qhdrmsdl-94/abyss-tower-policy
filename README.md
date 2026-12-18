@@ -17,3 +17,10 @@ Google Play 등록용 개인정보처리방침 게시 페이지입니다.
 GitHub Pages 게시 소스는 **`gh-pages` 브랜치 / (root)** 입니다. `gh-pages`에 푸시하면 몇 초 뒤 자동으로 다시 배포됩니다.
 `main` 브랜치는 사본이므로, 방침을 고칠 때는 `gh-pages`에 커밋하고 `main`에도 같은 내용을 반영해 주세요.
 (브랜치 이름이 나중에 헷갈리면 Settings → Pages에서 Source를 `main`으로 바꿔도 됩니다.)
+
+## 공수계산기 개인정보처리방침 (2026-12-18 추가)
+
+- 게시 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/gongsu/privacy-policy.html
+- 짧은 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/gongsu-privacy-policy.html
+- `gongsu/index.html` — 폴더 주소(https://qhdrmsdl-94.github.io/abyss-tower-policy/gongsu/)용, 같은 내용
+- 원본: `gongsu-android/privacy-policy.html` (시행일 2026-12-18 · 제공자 이봉위 · 문의 dkrlwmf123@gmail.com)
