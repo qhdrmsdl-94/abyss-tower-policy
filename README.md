@@ -38,3 +38,10 @@ GitHub Pages 게시 소스는 **`gh-pages` 브랜치 / (root)** 입니다. `gh-p
 - 짧은 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/cadviewer-privacy-policy.html
 - `cadviewer/index.html` — 폴더 주소(https://qhdrmsdl-94.github.io/abyss-tower-policy/cadviewer/)용, 같은 내용
 - 원본: `cad-viewer-android/privacy-policy.html` (시행일 2026-12-20 · 제공자 이봉위 · 문의 dkrlwmf123@gmail.com)
+
+## 총무 회비장부 개인정보처리방침 (2026-12-20 추가)
+
+- 게시 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/clubledger/privacy-policy.html
+- 짧은 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/clubledger-privacy-policy.html
+- `clubledger/index.html` — 폴더 주소(https://qhdrmsdl-94.github.io/abyss-tower-policy/clubledger/)용, 같은 내용
+- 내용: 기기 내 저장 · 연락처(`READ_CONTACTS`) · Google Drive `appDataFolder` 백업 · Firebase Firestore 클라우드 동기화(초대 코드 `CL-####`, 회원 전화번호 제외) · 납부일·팀원 변경 알림 · Google AdMob 광고 · Google Play 결제(PRO) · 데이터 삭제 방법 (앱 `com.bongwi.clubledger` · 시행일 2026-12-20 · 제공자 이봉위 · 문의 dkrlwmf123@gmail.com)
