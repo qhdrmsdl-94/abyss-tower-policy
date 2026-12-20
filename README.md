@@ -24,3 +24,17 @@ GitHub Pages 게시 소스는 **`gh-pages` 브랜치 / (root)** 입니다. `gh-p
 - 짧은 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/gongsu-privacy-policy.html
 - `gongsu/index.html` — 폴더 주소(https://qhdrmsdl-94.github.io/abyss-tower-policy/gongsu/)용, 같은 내용
 - 원본: `gongsu-android/privacy-policy.html` (시행일 2026-12-18 · 제공자 이봉위 · 문의 dkrlwmf123@gmail.com)
+
+## 현장 반장·차장 프로 계산기 개인정보처리방침 (2026-12-20 추가)
+
+- 게시 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/sitepro/privacy-policy.html
+- 짧은 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/sitepro-privacy-policy.html
+- `sitepro/index.html` — 폴더 주소(https://qhdrmsdl-94.github.io/abyss-tower-policy/sitepro/)용, 같은 내용
+- 원본: `site-pro-android/privacy-policy.html` (시행일 2026-12-20 · 제공자 이봉위 · 문의 dkrlwmf123@gmail.com)
+
+## 형틀 도면 뷰어 개인정보처리방침 (2026-12-20 추가)
+
+- 게시 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/cadviewer/privacy-policy.html
+- 짧은 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/cadviewer-privacy-policy.html
+- `cadviewer/index.html` — 폴더 주소(https://qhdrmsdl-94.github.io/abyss-tower-policy/cadviewer/)용, 같은 내용
+- 원본: `cad-viewer-android/privacy-policy.html` (시행일 2026-12-20 · 제공자 이봉위 · 문의 dkrlwmf123@gmail.com)

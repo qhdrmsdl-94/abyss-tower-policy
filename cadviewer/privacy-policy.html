@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>형틀 도면 뷰어 개인정보처리방침</title>
+<meta name="description" content="형틀 도면 뷰어(Android) 개인정보처리방침 — 기기 내 도면 보관, Google AdMob 광고, Google Play 결제(PRO), Google Drive 백업·복원 안내">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0 20px 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    line-height: 1.75; font-size: 16px; color: #1f2430; background: #f7f8fa;
+    -webkit-text-size-adjust: 100%; word-break: keep-all;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header { padding: 40px 0 8px; }
+  h1 { font-size: 24px; margin: 0 0 6px; letter-spacing: -0.02em; }
+  .sub { color: #6b7280; font-size: 14px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 36px 0 10px; padding-top: 18px; border-top: 1px solid #e5e7eb; letter-spacing: -0.01em; }
+  h3 { font-size: 16px; margin: 20px 0 6px; }
+  p, li { font-size: 15.5px; }
+  ul { padding-left: 20px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14.5px; }
+  th, td { border: 1px solid #e5e7eb; padding: 9px 10px; text-align: left; vertical-align: top; }
+  th { background: #eef1f5; font-weight: 600; white-space: nowrap; }
+  td code { white-space: normal; overflow-wrap: anywhere; }
+  .note { background: #fff; border: 1px solid #e5e7eb; border-left: 4px solid #7c8cf8; border-radius: 8px; padding: 12px 16px; margin: 16px 0; }
+  .note b { font-weight: 700; }
+  .note-inline { display: block; margin-top: 2px; color: #6b7280; font-size: 13px; line-height: 1.55; }
+  footer { margin-top: 48px; color: #6b7280; font-size: 13.5px; border-top: 1px solid #e5e7eb; padding-top: 16px; }
+  code { background: #eef1f5; padding: 1px 5px; border-radius: 4px; font-size: 13.5px; }
+  a { color: #3451d1; word-break: break-all; }
+  @media (max-width: 480px) {
+    body { padding: 0 16px 56px; }
+    h1 { font-size: 22px; }
+    p, li { font-size: 15px; }
+    table { font-size: 13.5px; }
+    th, td { padding: 8px 7px; }
+    th { white-space: normal; }
+    td:first-child, th:first-child { white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>형틀 도면 뷰어 개인정보처리방침</h1>
+  <p class="sub">시행일: 2026년 12월 20일 · 최종 개정일: 2026년 12월 20일</p>
+  <p class="sub">서비스명: 형틀 도면 뷰어 (Android) · 제공자: 이봉위</p>
+</header>
+
+<p>건설 현장의 도면 파일(<code>.dwg</code>·<code>.dxf</code>)을 열어 레이어 확인, 거리·면적 측정, 펜·메모 표시, 도면 저장·내보내기를 할 수 있는 Android 앱 <strong>형틀 도면 뷰어</strong>(이하 "앱")를 제공하는 <strong>이봉위</strong>(이하 "개발자")는 이용자의 개인정보를 소중히 다룹니다. 본 방침은 앱이 어떤 정보를 다루고, 무엇을 다루지 않으며, 광고·결제와 선택적 Google Drive 백업을 위해 Google이 처리할 수 있는 정보, 그리고 이용자가 선택할 수 있는 방법을 알려 드립니다.</p>
+
+<div class="note">
+  <strong>한 줄 요약</strong> — 앱에는 <strong>자체 회원가입·로그인이 없고</strong>, 불러온 도면 파일과 도면 목록·레이어 상태·측정 기록·설정은 <strong>이용자 기기 안에만 저장되며 개발자 서버로 전송·수집되지 않습니다.</strong> 다만 ① 앱에는 <strong>Google AdMob 광고</strong>가 포함되어 있어 광고 제공 과정에서 Google이 광고 ID(AAID)·기기 정보·대략적 위치·진단 데이터 등을 수집·이용할 수 있고(아래 3항), ② <strong>PRO 결제(월간 구독·평생권)</strong>는 Google Play가 처리하며(아래 4항), ③ 이용자가 직접 선택해 사용하는 <strong>Google Drive 백업·복원</strong> 기능을 사용하는 경우에 한해 Google 계정 연결 후 <strong>이용자 본인 Google Drive의 앱 전용 숨김 폴더(appDataFolder)</strong>에만 백업 파일이 저장됩니다(아래 5항). 개발자는 어느 경우에도 도면 파일과 백업 데이터를 수집하거나 보관하지 않습니다.
+</div>
+
+<h2>1. 개발자가 수집하지 않는 정보</h2>
+<p>앱은 자체 회원가입·로그인 절차가 없으며(선택적으로 사용하는 Google Drive 백업을 위한 Google 계정 연결은 아래 5항 참고), 개발자는 별도의 서버를 운영하지 않습니다. 따라서 개발자는 다음 정보를 <strong>수집하거나 보관하지 않습니다</strong>.</p>
+<ul>
+  <li>이름, 생년월일, 주민등록번호, 성별 등 신원 정보</li>
+  <li>휴대전화번호, 이메일 주소, 주소 등 연락처 정보<br><span class="note-inline">※ Google Drive 백업을 사용할 때 표시용 Google 계정 이메일은 이용자 기기 안에만 저장되며 개발자에게 전송되지 않습니다(5항).</span></li>
+  <li>GPS 위치, 연락처, 사진·연락처, 통화·문자 기록, 마이크·카메라</li>
+  <li>이용자가 불러온 <strong>도면 파일의 내용</strong> — 도면은 이용자 기기 안에서만 열리고, 개발자나 외부 서버로 전송되지 않습니다.</li>
+  <li>카드 번호·계좌 번호 등 결제 수단 정보 (인앱 결제는 Google Play가 처리하며 개발자는 결제 수단 정보를 받지 않습니다 — 4항)</li>
+</ul>
+<p>앱은 다음 권한만 사용합니다.</p>
+<ul>
+  <li><code>INTERNET</code> · <code>ACCESS_NETWORK_STATE</code> — ① <strong>광고(AdMob)를 불러오는 용도</strong>, ② 이용자가 선택한 경우에 한해 <strong>본인 Google Drive에 백업하고 복원하는 용도</strong></li>
+  <li><code>com.android.vending.BILLING</code> — <strong>Google Play 결제(PRO)</strong>를 조회·구매·복원하는 용도</li>
+  <li><code>WRITE_EXTERNAL_STORAGE</code>(Android 9 이하에서만) — PNG 화면 이미지·JSON 백업·<code>.dwg</code> 도면 파일을 기기의 다운로드 폴더에 저장하는 용도. Android 10 이상에서는 이 권한 없이 저장합니다.</li>
+</ul>
+<p>도면 파일(<code>.dwg</code>·<code>.dxf</code>)은 이용자가 파일 선택 화면에서 직접 고른 파일만 앱으로 읽어 들입니다. 앱은 기기의 다른 파일을 임의로 읽거나 목록을 수집하지 않습니다. 그 밖의 다른 권한은 요청하지 않으며, 앱의 도면 열람·측정 기능은 네트워크 없이 동작합니다.</p>
+
+<h2>2. 기기 안에만 저장되는 정보</h2>
+<p>앱을 사용하기 위해 아래 정보가 이용자 기기 안의 앱 저장소에 저장됩니다. 이 정보는 <strong>Google Drive 백업·복원 기능을 이용자가 직접 사용하지 않는 한 기기를 떠나지 않으며</strong>, 개발자나 제3자가 열람할 수 없습니다. 앱은 이 정보를 광고 목적을 포함한 어떤 목적으로도 외부에 전송하지 않습니다. (Google Drive 백업을 사용하는 경우의 전송·저장은 아래 5항에서 설명합니다.)</p>
+<div class="tablewrap">
+<table>
+  <tr><th>저장 항목</th><th>내용</th><th>보관 위치</th></tr>
+  <tr>
+    <td>불러온 도면 파일</td>
+    <td>이용자가 파일 선택 화면에서 직접 고른 <code>.dwg</code>·<code>.dxf</code> 원본 파일의 사본</td>
+    <td>기기 내 앱 전용 데이터베이스(<code>IndexedDB</code> · <code>cadviewer-db</code>)</td>
+  </tr>
+  <tr>
+    <td>도면 목록(열람 기록)</td>
+    <td>도면 이름, 카테고리, 파일 크기, 불러온 날짜</td>
+    <td>기기 내 <code>localStorage</code>(<code>cad.drawing.*</code>)</td>
+  </tr>
+  <tr>
+    <td>레이어 상태</td>
+    <td>도면별로 꺼 둔 레이어 목록</td>
+    <td>기기 내 <code>localStorage</code>(<code>cad.layers.*</code>)</td>
+  </tr>
+  <tr>
+    <td>측정 · 펜 · 메모 기록</td>
+    <td>도면별 거리·면적 측정값, 펜 선, 메모 글자와 위치</td>
+    <td>기기 내 <code>localStorage</code>(<code>cad.marks.*</code>)</td>
+  </tr>
+  <tr>
+    <td>화면 · 도면 설정</td>
+    <td>배경색, 스냅·직교 보정·손가락 오프셋 커서, 회전 각도, 화면 켜짐 유지 등</td>
+    <td>기기 내 <code>localStorage</code>(<code>cad.settings</code>)</td>
+  </tr>
+  <tr>
+    <td>Google Drive 백업 상태</td>
+    <td><em>(선택 기능을 사용한 경우만)</em> 표시용 Google 계정 이메일, 마지막 백업·복원 시각 (접근 토큰은 저장하지 않음)</td>
+    <td>기기 내 앱 저장소(<code>SharedPreferences</code>)</td>
+  </tr>
+  <tr>
+    <td>광고 · PRO 표시 상태</td>
+    <td>앱 오프닝 광고의 마지막 노출 날짜(하루 1회 제한용), Google Play 구매 확인 결과에 따른 PRO 사용 여부 등 화면 표시 상태</td>
+    <td>기기 내 앱 저장소(<code>SharedPreferences</code>)</td>
+  </tr>
+</table>
+</div>
+<p>위 정보는 이용자가 앱 안에서 직접 삭제하거나 앱을 삭제하면 함께 삭제됩니다(아래 8항 참고). 단, Google Drive에 백업한 데이터는 기기 데이터가 아니라 이용자 본인의 Google Drive에 있으므로, 기기 초기화·앱 삭제로는 지워지지 않습니다(아래 5항·8항 참고).</p>
+
+<h2>3. 광고(Google AdMob)와 제3자 처리</h2>
+<p>앱은 Google의 모바일 광고 SDK(<strong>Google Mobile Ads SDK · AdMob</strong>)를 통해 화면 아래 <strong>배너 광고</strong>와 앱을 열 때 하루 한 번 표시되는 <strong>앱 오프닝 전면 광고</strong>를 제공합니다. 광고를 제거한 PRO(아래 4항) 사용 중에는 두 광고 모두 표시되지 않습니다. 광고를 제공하기 위해 Google은 아래와 같은 정보를 자동으로 수집·처리할 수 있습니다. 이는 <strong>맞춤형 광고</strong>를 제공하거나 <strong>비맞춤형 광고</strong>를 게재하고, 광고의 품질·성과를 측정하기 위한 것입니다.</p>
+<div class="tablewrap">
+<table>
+  <tr><th>항목</th><th>내용</th><th>처리 주체</th></tr>
+  <tr>
+    <td>광고 ID(AAID) 등 기기 식별자</td>
+    <td>Android 광고 ID(재설정·삭제 가능한 식별자), 앱 설치·실행 식별 정보</td>
+    <td>Google</td>
+  </tr>
+  <tr>
+    <td>기기 정보</td>
+    <td>기기 모델, 운영체제 버전, 언어·지역 설정, 화면 크기 등</td>
+    <td>Google</td>
+  </tr>
+  <tr>
+    <td>대략적 위치</td>
+    <td>IP 주소를 기반으로 추정한 대략적 지역(도시·지역 수준). 앱은 GPS 위치를 요청하지 않습니다.</td>
+    <td>Google</td>
+  </tr>
+  <tr>
+    <td>IP 주소 · 네트워크 정보</td>
+    <td>광고 요청 시 전달되는 IP 주소, 네트워크 연결 상태</td>
+    <td>Google</td>
+  </tr>
+  <tr>
+    <td>광고 상호작용 · 진단 데이터</td>
+    <td>광고 노출·클릭 등 상호작용 정보, 광고 SDK의 오류·진단 로그, 성과 측정 정보</td>
+    <td>Google</td>
+  </tr>
+</table>
+</div>
+<p>개발자는 위 정보를 직접 수집·보관하지 않으며, 개별 이용자를 식별할 수 있는 형태로 제공받지 않습니다. Google이 처리하는 정보의 자세한 내용은 아래 문서에서 확인할 수 있습니다.</p>
+<ul>
+  <li>Google 개인정보처리방침: <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener">https://policies.google.com/privacy?hl=ko</a></li>
+  <li>Google 광고 기술 안내: <a href="https://policies.google.com/technologies/ads?hl=ko" target="_blank" rel="noopener">https://policies.google.com/technologies/ads?hl=ko</a></li>
+  <li>Google 파트너 서비스의 데이터 이용(맞춤형 광고 포함): <a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites?hl=ko</a></li>
+</ul>
+
+<h3>맞춤형 광고 선택 및 거부 방법</h3>
+<ul>
+  <li><strong>기기 설정</strong>: Android <em>설정 → Google → 광고</em>에서 <strong>광고 ID 삭제</strong>를 선택하거나 <strong>맞춤형 광고 선택 해제</strong>를 켜면 맞춤형 광고에 광고 ID가 사용되지 않습니다.</li>
+  <li><strong>온라인 설정</strong>: <a href="https://adssettings.google.com" target="_blank" rel="noopener">https://adssettings.google.com</a> 에서 Google 계정의 광고 설정을 바꿀 수 있습니다.</li>
+  <li>맞춤형 광고를 거부하더라도 앱의 모든 기록·계산 기능은 그대로 사용할 수 있으며, 이 경우 <strong>비맞춤형 광고</strong>가 표시됩니다.</li>
+  <li>유럽경제지역(EEA)·영국 등에서 접속하는 경우, 관련 법령에 따라 Google의 동의 메시지(Google UMP)가 먼저 표시될 수 있습니다.</li>
+</ul>
+
+
+<h2>4. Google Play 결제(PRO)</h2>
+<p>앱은 <strong>Google Play 결제(Google Play Billing)</strong>를 통해 <strong>PRO</strong>를 판매합니다. ① <strong>월간 구독</strong> <code>cad_viewer_pro_monthly</code> (월 4,900원, 매월 자동 결제)과 ② <strong>평생 PRO</strong> <code>cad_viewer_pro_lifetime</code> (평생 29,000원, 1회 결제)입니다. 결제·구독 관리·영수증 발급·환불은 <strong>Google Play</strong>가 처리하며, <strong>개발자는 이용자의 카드 번호·계좌 정보·Google 계정 비밀번호를 받거나 보관하지 않습니다.</strong></p>
+<div class="tablewrap">
+<table>
+  <tr><th>구분</th><th>내용</th></tr>
+  <tr>
+    <td>처리 주체</td>
+    <td>Google LLC (Google Play 결제 시스템)</td>
+  </tr>
+  <tr>
+    <td>앱이 확인하는 정보</td>
+    <td>상품 ID, 구매 상태, 구매 토큰 — 구매 확인·복원을 위해 Google Play Billing 라이브러리가 조회하며, 앱은 이를 별도로 저장하지 않습니다.</td>
+  </tr>
+  <tr>
+    <td>개발자가 확인하는 정보</td>
+    <td>개별 이용자의 결제 정보는 제공되지 않으며, Google Play Console의 집계된 판매 통계만 확인합니다.</td>
+  </tr>
+  <tr>
+    <td>구독 해지·환불</td>
+    <td>Google Play 앱 → 결제 및 정기 결제(구독)에서 직접 해지·관리할 수 있습니다.</td>
+  </tr>
+  <tr>
+    <td>PRO 적용 내용</td>
+    <td>하단 배너·앱 오프닝 광고 제거, 면적 측정, 펜 16색, 메모, <code>.dwg</code> 저장·공유, Google Drive 자동 백업. 광고 제거 외에 개발자가 추가로 수집하는 정보는 없습니다.</td>
+  </tr>
+</table>
+</div>
+<p>Google Play 결제와 관련하여 Google이 처리하는 정보는 Google 개인정보처리방침(<a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener">https://policies.google.com/privacy?hl=ko</a>)과 Google Play 서비스 약관을 따릅니다.</p>
+
+<h2>5. Google Drive 백업·복원(선택 기능)과 Google 계정 연결</h2>
+<p>이용자는 앱의 <strong>[Google Drive 자동 백업]</strong> 기능을 <strong>선택적으로</strong> 사용해 도면 목록·레이어 상태·측정 기록·설정(및 불러온 도면 파일)을 본인의 Google 계정 Google Drive에 백업하고, 같은 Google 계정을 쓰는 다른 기기에서 복원할 수 있습니다. 이 기능은 이용자가 직접 연결·백업을 시작할 때만 동작하며, 사용하지 않아도 앱의 도면 열람·측정 기능을 Google 계정 연결 없이 그대로 사용할 수 있습니다.</p>
+<div class="tablewrap">
+<table>
+  <tr><th>구분</th><th>내용</th></tr>
+  <tr>
+    <td>수집·이용 목적</td>
+    <td>이용자 본인의 기기 간 도면·측정 기록·설정 <strong>백업 및 복원(복구·이전)</strong> 목적으로만 사용합니다. 광고·분석·마케팅 또는 그 밖의 목적으로 사용하지 않습니다.</td>
+  </tr>
+  <tr>
+    <td>백업 대상 정보</td>
+    <td>위 2항의 기기 저장 정보 중 도면 목록·레이어 상태·측정/펜/메모 기록·설정과, 이용자가 불러온 도면 파일의 원본 데이터(<code>localStorage</code>의 <code>cad.*</code> 항목과 <code>IndexedDB</code>의 도면 파일).</td>
+  </tr>
+  <tr>
+    <td>Google 계정 연결(인증)</td>
+    <td>이 기능을 처음 사용할 때 Google 계정 선택과 Google Drive 접근 권한 동의 화면이 표시됩니다. 앱은 Google Identity Services(Authorization API)로 <code>https://www.googleapis.com/auth/drive.appdata</code>(앱이 만든 앱 전용 데이터에만 접근), <code>openid</code>, <code>https://www.googleapis.com/auth/userinfo.email</code>(계정 이메일 표시용) 범위의 접근 토큰을 발급받습니다.</td>
+  </tr>
+  <tr>
+    <td>저장 위치</td>
+    <td>백업 파일(<code>cadviewer_backup.json</code>)은 <strong>이용자 본인의 Google Drive 안 앱 전용 숨김 폴더(<code>appDataFolder</code>)에만</strong> 저장됩니다. 일반 Google Drive 화면이나 다른 앱에는 표시되지 않으며, 이용자 본인의 Drive 저장 공간을 사용합니다. 도면 파일이 포함되므로 백업 파일 크기가 커질 수 있습니다.</td>
+  </tr>
+  <tr>
+    <td>개발자 서버·전송</td>
+    <td><strong>개발자 서버를 거치지 않습니다.</strong> 앱은 이용자 기기에서 Google Drive API로 HTTPS(TLS) 직접 통신하며, 도면 파일과 백업 데이터는 개발자 또는 제3자에게 전송·저장되지 않고 개발자가 열람할 수 없습니다.</td>
+  </tr>
+  <tr>
+    <td>자동 백업</td>
+    <td>Google 계정을 연결하면 도면·측정 기록·설정이 바뀐 뒤 자동으로 위 백업 파일에 저장합니다(변경 후 약 4초 뒤).</td>
+  </tr>
+  <tr>
+    <td>기기에 저장되는 정보</td>
+    <td>표시용 Google 계정 이메일과 마지막 백업·복원 시각만 기기 내 앱 저장소(<code>SharedPreferences</code>)에 저장합니다. <strong>접근 토큰은 저장하지 않으며</strong> 필요할 때마다 Google 인증으로 새로 발급받습니다(토큰 유효 시간 약 1시간).</td>
+  </tr>
+  <tr>
+    <td>암호화</td>
+    <td>전송 구간은 HTTPS(TLS)로 암호화됩니다. 백업 파일 자체는 별도 암호화 없이 JSON 형식으로 저장되며 도면 파일·도면 이름·측정값·메모가 포함될 수 있으므로, 도면의 기밀 유지가 필요한 경우 백업 사용 여부를 신중히 결정하고 Google 계정의 비밀번호·2단계 인증 등 계정 보안을 유지해 주세요.</td>
+  </tr>
+</table>
+</div>
+<p><strong>연결 해제 및 백업 데이터 삭제 방법</strong></p>
+<ul>
+  <li><strong>Google 계정에서 연결 해제</strong>: <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">https://myaccount.google.com/connections</a>(내 Google 계정 → 보안 → 타사 앱 및 서비스 연결)에서 형틀 도면 뷰어의 접근을 삭제하면, 앱이 만든 Google Drive 앱 데이터(<code>appDataFolder</code>의 백업 파일)가 함께 삭제됩니다.</li>
+  <li><strong>덮어쓰기</strong>: 앱에서 백업을 실행하면 기존 백업 파일이 새 백업 내용으로 교체됩니다.</li>
+  <li><strong>앱 삭제와의 관계</strong>: 앱 삭제는 이용자 <strong>기기</strong>에 저장된 도면·측정 기록만 지우며, Google Drive에 백업한 파일은 지우지 않습니다. Drive 백업을 지우려면 위 Google 계정 연결 해제를 이용해 주세요.</li>
+</ul>
+<p>이 기능과 관련하여 Google이 처리하는 정보(Google 계정, Google Drive 저장·전송 등)는 Google 개인정보처리방침(<a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener">https://policies.google.com/privacy?hl=ko</a>)을 따릅니다. Google Play 서비스를 사용할 수 없는 기기에서는 이 기능이 동작하지 않으며, 그 경우에도 앱의 도면 열람·측정 기능은 정상 동작합니다.</p>
+
+<h2>6. 개인정보의 제3자 제공 및 처리 위탁</h2>
+<p>개발자는 이용자의 개인정보를 판매하거나 제3자에게 제공하지 않으며, 별도의 처리 위탁을 두고 있지 않습니다. 다만 다음의 경우 Google LLC 및 그 계열사가 자사의 개인정보처리방침에 따라 정보를 처리합니다.</p>
+<ul>
+  <li><strong>광고</strong>: 위 3항의 광고 제공을 위해 앱에 포함된 Google Mobile Ads SDK를 통해 정보를 처리합니다.</li>
+  <li><strong>Google Play 결제</strong>: 위 4항의 인앱 상품(광고 제거 PRO) 결제·구독 관리·환불을 위해 Google Play가 결제 정보와 Google 계정 정보를 처리합니다.</li>
+  <li><strong>Google Drive 백업(이용자가 선택한 경우)</strong>: 위 5항의 백업·복원을 위해 Google Drive API를 통해 이용자 본인의 Google Drive에 백업 파일을 저장·전송합니다. 이때 이용자 본인의 Google 계정 인증이 사용됩니다.</li>
+</ul>
+<p>이 과정에서 해당 정보는 대한민국 외의 국가(미국 등)에 있는 Google의 서버에서 처리·보관될 수 있습니다.</p>
+
+<h2>7. 아동의 개인정보</h2>
+<p>앱은 건설 현장에서 일하는 성인 근로자를 위한 실무 도구로, <strong>만 14세 미만 아동을 대상으로 하지 않습니다</strong>. 개발자는 아동의 개인정보를 알면서 수집하지 않으며, 아동의 정보가 수집된 사실을 알게 된 경우 지체 없이 삭제합니다.</p>
+
+<h2>8. 이용자의 권리와 데이터 삭제 방법</h2>
+<ul>
+  <li><strong>도면 삭제</strong>: 도면 목록에서 도면의 <strong>더보기 → 도면 삭제</strong>를 누르면 그 도면의 원본 파일·레이어 상태·측정/펜/메모 기록이 기기에서 삭제됩니다. 되돌릴 수 없습니다. (Google Drive에 백업한 파일은 지워지지 않습니다.)</li>
+  <li><strong>측정·펜·메모 삭제</strong>: 도면 화면에서 해당 측정·면적·메모·펜 표시를 선택해 삭제할 수 있습니다.</li>
+  <li><strong>앱 데이터 전체 삭제</strong>: Android <em>설정 → 앱 → 형틀 도면 뷰어 → 저장공간 → 데이터 삭제</em>를 누르거나 앱을 삭제하면 기기에 저장된 모든 도면 파일·목록·측정 기록·설정·광고/PRO 표시 상태가 함께 삭제됩니다.</li>
+  <li><strong>Google Drive 백업 삭제·연결 해제</strong>: 내 Google 계정 → 보안 → 타사 앱 및 서비스 연결(<a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">https://myaccount.google.com/connections</a>)에서 형틀 도면 뷰어의 접근을 삭제하면 Google Drive의 앱 전용 숨김 폴더에 저장된 백업 파일이 삭제되고 계정 연결이 해제됩니다.</li>
+  <li><strong>광고 ID 통제</strong>: 위 3항의 방법으로 광고 ID를 재설정·삭제하거나 맞춤형 광고를 해제할 수 있습니다.</li>
+  <li><strong>결제·구독 관리</strong>: Google Play 앱 → 결제 및 정기 결제에서 구독 해지·환불을 요청할 수 있습니다.</li>
+  <li><strong>문의</strong>: 그 밖의 요청은 아래 문의처로 보내 주시면 지체 없이 안내해 드립니다.</li>
+</ul>
+
+<h2>9. 개인정보의 보관 및 파기</h2>
+<p>개발자는 개인정보를 수집하지 않으므로 보관·파기할 개인정보가 없습니다. 기기에 저장된 도면 파일·목록·측정 기록·설정은 이용자가 삭제하거나 앱을 삭제하는 시점에 파기됩니다. Google Drive에 백업한 파일은 이용자 본인의 Google Drive에 있는 동안 유지되며, 이용자가 연결을 해제하거나 덮어쓰면 삭제·교체됩니다. 광고·Google Play 결제 및 Google Drive 서비스 제공을 위해 Google이 처리하는 정보의 보관 기간은 Google의 개인정보처리방침을 따릅니다.</p>
+
+<h2>10. 개인정보의 안전성 확보 조치</h2>
+<p>앱은 기록·계산 기능에서 외부 서버와 데이터를 주고받지 않습니다. 기기에 저장되는 정보는 운영체제의 앱 전용 저장 공간과 앱 데이터 보호 정책을 따르며, 다른 앱이 직접 읽을 수 없습니다. 광고 요청은 Google의 SDK가 HTTPS로 전송합니다. Google Drive 백업 데이터는 이용자 본인의 Google Drive 안 앱 전용 숨김 폴더(<code>appDataFolder</code>)에만 저장되고, 앱과 Google Drive API 간 HTTPS(TLS)로 전송되며, 앱은 접근 토큰을 저장하지 않습니다.</p>
+
+<h2>11. 방침의 변경</h2>
+<p>본 방침이 변경되는 경우, 변경 사유와 내용을 본 페이지에 게시하고 시행일 7일 전부터 알려 드립니다. 수집 항목 추가 등 중요한 변경은 30일 전에 앱 업데이트 안내 또는 앱 내 공지로 알립니다.</p>
+
+<h2>12. 문의처</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>제공자(개발자)</th><td>이봉위</td></tr>
+  <tr><th>앱 이름</th><td>형틀 도면 뷰어 (Android)</td></tr>
+  <tr><th>이메일</th><td><a href="mailto:dkrlwmf123@gmail.com">dkrlwmf123@gmail.com</a></td></tr>
+</table>
+</div>
+<p>문의는 이메일로 받으며, 영업일 기준 3일 이내에 답변드립니다.</p>
+
+<footer>
+  본 개인정보처리방침은 대한민국 「개인정보 보호법」, Google Play 정책, Google AdMob 광고 안내, Google Play 결제 정책 및 Google Drive API 약관을 기준으로 작성되었습니다.<br>
+  시행일: 2026년 12월 20일 · 최종 개정일: 2026년 12월 20일
+</footer>
+</div>
+</body>
+</html>
