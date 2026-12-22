@@ -52,4 +52,4 @@ GitHub Pages 게시 소스는 **`gh-pages` 브랜치 / (root)** 입니다. `gh-p
 - 짧은 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/pixeldawn-privacy-policy.html
 - `pixeldawn/index.html` — 폴더 주소(https://qhdrmsdl-94.github.io/abyss-tower-policy/pixeldawn/)용, 같은 내용
 - 원본: `dot-rpg-android/store/privacy_policy.html` (시행일 2026-12-22 · 제공자 봉근이(이봉위) · 문의 dkrlwmf123@gmail.com)
-- 내용: 게임 진행 정보의 기기 내 저장(localStorage) · 회원가입·자체 서버 없음 · Google AdMob 광고(배너·하루 1회 앱 오프닝·선택형 보상형 광고, 광고 ID) · Google Play 인앱 결제(인앱 상품·모험가의 축복 30일 정기 구독) · 선택적 Firebase 연동(현재 미사용) · 권한(INTERNET·ACCESS_NETWORK_STATE·BILLING·AD_ID) · 데이터 삭제 방법 (앱 `com.bongwi.pixeldawn`)
+- 내용: 게임 진행 정보의 기기 내 저장(localStorage) · 회원가입·자체 서버 없음 · Google AdMob 광고(하단 배너·선택형 보상형 광고, 전면광고 없음, 광고 ID) · Google Play 인앱 결제(인앱 상품·모험가의 축복 30일 정기 구독) · 선택적 Firebase 연동(현재 미사용) · 권한(INTERNET·ACCESS_NETWORK_STATE·BILLING·AD_ID) · 데이터 삭제 방법 (앱 `com.bongwi.pixeldawn`)
