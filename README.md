@@ -23,7 +23,8 @@ GitHub Pages 게시 소스는 **`gh-pages` 브랜치 / (root)** 입니다. `gh-p
 - 게시 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/gongsu/privacy-policy.html
 - 짧은 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/gongsu-privacy-policy.html
 - `gongsu/index.html` — 폴더 주소(https://qhdrmsdl-94.github.io/abyss-tower-policy/gongsu/)용, 같은 내용
-- 원본: `gongsu-android/privacy-policy.html` (시행일 2026-12-18 · 제공자 이봉위 · 문의 dkrlwmf123@gmail.com)
+- 원본: `gongsu-android/privacy-policy.html` (시행일 2026-12-23 · 제공자 이봉위 · 문의 dkrlwmf123@gmail.com)
+- 2026-12-23 개정: Google Play 인앱 결제(광고 제거 PRO 월 1,900원 구독 · 평생 6,900원), `com.android.vending.BILLING` 권한, 광고 ID 권한(AD_ID·ACCESS_ADSERVICES_*) 반영
 
 ## 현장 반장·차장 프로 계산기 개인정보처리방침 (2026-12-20 추가)
 
@@ -51,5 +52,5 @@ GitHub Pages 게시 소스는 **`gh-pages` 브랜치 / (root)** 입니다. `gh-p
 - 게시 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/pixeldawn/privacy-policy.html
 - 짧은 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/pixeldawn-privacy-policy.html
 - `pixeldawn/index.html` — 폴더 주소(https://qhdrmsdl-94.github.io/abyss-tower-policy/pixeldawn/)용, 같은 내용
-- 원본: `dot-rpg-android/store/privacy_policy.html` (시행일 2026-12-22 · 제공자 봉근이(이봉위) · 문의 dkrlwmf123@gmail.com)
-- 내용: 게임 진행 정보의 기기 내 저장(localStorage) · 회원가입·자체 서버 없음 · Google AdMob 광고(하단 배너·선택형 보상형 광고, 전면광고 없음, 광고 ID) · Google Play 인앱 결제(인앱 상품·모험가의 축복 30일 정기 구독) · 선택적 Firebase 연동(현재 미사용) · 권한(INTERNET·ACCESS_NETWORK_STATE·BILLING·AD_ID) · 데이터 삭제 방법 (앱 `com.bongwi.pixeldawn`)
+- 원본: `dot-rpg-android/store/privacy_policy.html` (시행일 2026-12-23 · 제공자 봉근이(이봉위) · 문의 dkrlwmf123@gmail.com)
+- 내용: 게임 진행 정보의 기기 내 저장(localStorage) · 회원가입·자체 서버 없음 · Google Firebase Firestore 온라인 연동(공지·쿠폰·우편·점검 조회, 쿠폰 사용 횟수만 기록 · 개인정보 미전송) · Google AdMob 광고(하단 배너·선택형 보상형 광고, 전면광고·앱 오프닝 광고 없음, 광고 ID) · Google Play 인앱 결제(유료 상품 19종·모험가의 축복 30일 정기 구독) · Google 로그인·클라우드 세이브 미연결(계정 연동은 로컬 방식) · 권한(INTERNET·ACCESS_NETWORK_STATE·BILLING·AD_ID) · 데이터 삭제 방법 (앱 `com.bongwi.pixeldawn` · 시행일 2026-12-23)
