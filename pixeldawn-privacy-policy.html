@@ -34,87 +34,113 @@
 <div class="wrap">
 <header>
   <h1>픽셀 여명: 루멘 크로니클 개인정보처리방침</h1>
-  <p class="sub">시행일: 2026년 12월 22일 · 최종 개정일: 2026년 12월 22일</p>
+  <p class="sub">시행일: 2026년 12월 23일 · 최종 개정일: 2026년 12월 23일 (온라인 연동(Firestore)·광고·계정 상태 최신화)</p>
   <p class="sub">서비스명: 픽셀 여명: 루멘 크로니클 (Android · 패키지 com.bongwi.pixeldawn) · 제공자: 봉근이(이봉위)</p>
 </header>
 
-<p>모바일 게임 <strong>픽셀 여명: 루멘 크로니클</strong>(이하 "게임")을 제공하는 <strong>봉근이(이봉위)</strong>(이하 "개발자")는 이용자의 개인정보를 소중히 다룹니다. 본 방침은 게임이 어떤 정보를 다루고, 어떤 제3자 서비스(광고·결제)가 함께 동작하며, 이용자가 어떤 권리를 갖는지 알려 드립니다.</p>
+<p>모바일 게임 <strong>픽셀 여명: 루멘 크로니클</strong>(이하 "게임")을 제공하는 <strong>봉근이(이봉위)</strong>(이하 "개발자")는 이용자의 개인정보를 소중히 다룹니다. 본 방침은 게임이 어떤 정보를 다루고, 어떤 제3자 서비스(온라인 연동·광고·결제)가 함께 동작하며, 이용자가 어떤 권리를 갖는지 알려 드립니다.</p>
 
 <div class="note">
-  <strong>한 줄 요약</strong> — 이 게임은 <strong>회원가입이 없고, 개발자 서버가 없습니다.</strong> 게임 기록은 이용자의 기기 안에만 저장되며, 앱을 삭제하거나 게임 내 초기화를 하면 함께 삭제됩니다. 다만 게임에는 <strong>Google AdMob 광고</strong>와 <strong>Google Play 인앱 결제(Google Play Billing)</strong>가 포함되어, 해당 서비스는 Google의 정책에 따라 광고 ID 등 정보를 처리합니다(아래 4·5항).
+  <strong>한 줄 요약</strong> — 이 게임은 <strong>회원가입이 없고, 개발자가 운영하는 별도 서버가 없습니다.</strong> 게임 기록은 이용자의 기기 안에만 저장되며, 앱을 삭제하거나 기기에서 앱 데이터를 삭제하면 함께 삭제됩니다. 다만 ① 게임은 공지·쿠폰·우편·점검 안내를 받기 위해 <strong>Google Firebase Firestore</strong>에 접속하지만 개인정보·계정 정보는 전송하지 않고(아래 6항), ② <strong>Google AdMob 광고</strong>(하단 배너·선택형 보상형, 전면광고·앱 오프닝 광고 없음)와 ③ <strong>Google Play 인앱 결제(Google Play Billing)</strong>가 포함되어 해당 서비스는 Google의 정책에 따라 광고 ID 등 정보를 처리합니다(아래 4·5항).
 </div>
 
 <h2>1. 개발자가 직접 수집하는 개인정보</h2>
-<p>개발자는 다음 정보를 <strong>수집하지 않으며, 어떤 서버로도 전송·보관하지 않습니다</strong>.</p>
+<p>개발자는 다음 정보를 <strong>수집하지 않으며, 개발자 서버로 전송·보관하지 않습니다</strong>.</p>
 <ul>
   <li>이름, 생년월일, 성별, 주민등록번호 등 신원 정보</li>
   <li>휴대전화번호, 이메일 주소(계정 가입 없음), 주소</li>
   <li>위치정보(GPS), 연락처, 사진·파일, 통화·문자 기록</li>
-  <li>게임 진행 데이터의 서버 백업(기기 저장만)</li>
+  <li>게임 진행 데이터의 서버 백업(클라우드 세이브 없음 · 기기 저장만)</li>
 </ul>
-<p>게임은 계정을 만들지 않으므로, 개발자가 이용자를 특정할 수 있는 정보를 보관하지 않습니다.</p>
+<p>게임은 계정을 만들지 않으므로, 개발자가 이용자를 특정할 수 있는 정보를 보관하지 않습니다. 게임이 운영 공지·쿠폰·우편·점검 안내를 위해 접속하는 Google Firebase Firestore에는 이용자를 식별하는 정보(계정·기기 ID 등)를 보내지 않습니다(아래 6항).</p>
 
 <h2>2. 기기 안에만 저장되는 정보</h2>
-<p>게임 진행을 위해 아래 정보가 이용자 기기 앱 내부 저장소(WebView <code>localStorage</code>, 키 <code>pixeldaw_save_v1</code> 등)에 저장됩니다. 이 정보는 <strong>기기를 떠나지 않으며</strong>, 광고·결제 목적 외에는 외부로 전송되지 않습니다.</p>
+<p>게임 진행을 위해 아래 정보가 이용자 기기 앱 내부 저장소(WebView <code>localStorage</code>, 키 <code>pixeldaw_save_v1</code> 등)에 저장됩니다. 이 정보는 <strong>기기를 떠나지 않으며</strong>, 개발자나 제3자가 열람할 수 없습니다. 게임은 이 정보를 광고 목적을 포함한 어떤 목적으로도 외부에 전송하지 않으며, 아래 6항의 공지·쿠폰 조회에도 게임 진행 정보는 포함되지 않습니다.</p>
 <table>
   <tr><th>저장 항목</th><th>내용</th><th>보관 위치</th></tr>
   <tr><td>게임 진행 정보</td><td>레벨, 경험치, 스테이지·난이도 진행도, 무한의 탑 최고 층수, 보유 재화(골드·다이아·보호 주문서)</td><td>기기 내 localStorage</td></tr>
   <tr><td>보유·성장 정보</td><td>강화 단계, 변신·펫 보유 목록·각성, 시즌 패스 진행·보상 수령, 출석·일일 미션, 칭호·랭킹 기록</td><td>기기 내 localStorage</td></tr>
   <tr><td>설정</td><td>사운드(BGM·효과음 켜기/끄기·볼륨), 그래픽·편의 설정(화면 흔들림·저전력 모드 등)</td><td>기기 내 localStorage</td></tr>
   <tr><td>구매 기록</td><td>구매한 상품 ID, 구매 시각, Google Play 결제 토큰, 구독 만료 시각(모험가의 축복)</td><td>기기 내 localStorage</td></tr>
-  <tr><td>광고 노출 기록</td><td>보상형 광고 일일·주간 수령 횟수와 버프 만료 시각</td><td>기기 내 localStorage · 앱 설정(SharedPreferences)</td></tr>
+  <tr><td>광고 노출 기록</td><td>보상형 광고 일일·주간 수령 횟수와 버프 만료 시각</td><td>기기 내 localStorage(게임 세이브)</td></tr>
+  <tr><td>기기 구매 영수증 원장</td><td>구매한 상품 ID, 구매 시각, 결제 토큰, 구독 만료 시각 — 구매 권리 복원에 사용하는 로컬 원장(<code>pixeldaw_receipts_v1</code>)</td><td>기기 내 localStorage</td></tr>
 </table>
 <p>위 정보는 이용자가 직접 삭제할 수 있습니다(아래 7항 참고).</p>
 
 <h2>3. 앱이 요청하는 권한</h2>
 <table>
   <tr><th>권한</th><th>용도</th><th>비고</th></tr>
-  <tr><td>인터넷 (<code>android.permission.INTERNET</code>)</td><td>광고(AdMob) 불러오기 · Google Play 결제</td><td>게임 본체는 오프라인으로 실행됩니다</td></tr>
-  <tr><td>네트워크 상태 (<code>ACCESS_NETWORK_STATE</code>)</td><td>광고·결제 연결 상태 확인</td><td></td></tr>
+  <tr><td>인터넷 (<code>android.permission.INTERNET</code>)</td><td>광고(AdMob) 불러오기 · Google Play 결제 · 공지·쿠폰·우편·점검 안내 조회(Firebase Firestore)</td><td>게임 본체는 오프라인으로도 실행됩니다</td></tr>
+  <tr><td>네트워크 상태 (<code>ACCESS_NETWORK_STATE</code>)</td><td>광고·결제·온라인 연동 연결 상태 확인</td><td></td></tr>
   <tr><td>Google Play 결제 (<code>com.android.vending.BILLING</code>)</td><td>인앱 상품·모험가의 축복 정기 구독 결제</td><td>결제는 Google Play가 처리합니다</td></tr>
-  <tr><td>광고 ID (<code>com.google.android.gms.permission.AD_ID</code>)</td><td>AdMob 광고 게재·빈도 측정</td><td>Google Mobile Ads SDK가 자동 선언합니다</td></tr>
+  <tr><td>광고 ID (<code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_*</code>)</td><td>AdMob 광고 게재·빈도 측정</td><td>Google Mobile Ads SDK가 자동 선언합니다</td></tr>
 </table>
 <p>위외에 위치·연락처·사진·저장공간·전화·문자·마이크 권한은 요청하지 않습니다.</p>
 
 <h2>4. 광고 (Google AdMob)</h2>
-<p>게임은 Google AdMob을 통해 <strong>하단 배너 및 선택형 보상형 광고(전면광고 없음)</strong>를 표시합니다. 보상형 광고는 이용자가 상점에서 <strong>[광고 보고 받기]</strong>를 누를 때만 재생됩니다. AdMob SDK(Google Mobile Ads SDK)는 광고를 불러오고 게재하기 위해 Google의 정책에 따라 다음 정보를 처리할 수 있습니다.</p>
+<p>게임은 Google AdMob을 통해 <strong>하단 배너 및 선택형 보상형 광고(전면광고·앱 오프닝 광고 없음)</strong>를 표시합니다. 보상형 광고는 이용자가 상점에서 <strong>[광고 보고 받기]</strong>를 누를 때만 재생됩니다. AdMob SDK(Google Mobile Ads SDK)는 광고를 불러오고 게재하기 위해 Google의 정책에 따라 다음 정보를 처리할 수 있습니다.</p>
 <ul>
   <li>광고 ID(Android 광고 ID · 재설정·삭제 가능) 및 기기 정보, IP 주소, 대략적인 기기 위치(IP 기반), 광고 상호작용 기록</li>
   <li>이용 목적: 광고 게재, 광고 빈도 제한, 측정·부정 행위 방지</li>
   <li>처리 주체: Google LLC 및 그 계열사 — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>, <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob 및 개인정보 보호</a></li>
 </ul>
 <p>이용자는 기기 설정(Android 설정 → 개인정보 보호 → 광고)에서 <strong>광고 ID 재설정</strong> 또는 <strong>맞춤 광고 선택 해제</strong>를 할 수 있습니다. 게임은 <strong>영구 광고 제거권</strong>을 구매한 경우 하단 배너 광고를 표시하지 않으며, 보상형 광고도 영상 재생 없이 보상이 즉시 지급됩니다(AdMob SDK 초기화는 유지될 수 있으며, 수집 항목은 동일합니다). 보상형 광고는 선택한 경우에만 재생되고, 시청을 끝내지 않으면 보상이 지급되지 않습니다.</p>
-<p>현재 빌드(v0.5.11, 출시 준비본)는 <strong>출시 전 테스트용 광고 단위 ID</strong>(Google 공식 테스트 ID)를 사용합니다. 실제 서비스 전 실제 AdMob ID로 교체하며, 이때에도 본 항목의 고지는 동일하게 적용됩니다.</p>
+<p>현재 빌드(v0.5.17, 출시 준비본)는 <strong>출시 전 테스트용 광고 단위 ID</strong>(Google 공식 테스트 ID)를 사용합니다. 정식 출시 전 실제 AdMob 광고 단위 ID로 교체하며, 교체 후에도 본 항목의 고지는 동일하게 적용됩니다.</p>
 
 <h2>5. 인앱 결제 · 정기 구독 (Google Play Billing)</h2>
-<p>게임의 유료 상품(다이아 충전, 스타터 팩, 영구 광고 제거권, 골드·프리미엄 패스, 한정팩, 패스 단계 즉시 해금, 모험가의 축복 30일 정기 구독)은 <strong>Google Play Billing</strong>을 통해 결제됩니다.</p>
+<p>게임의 유료 상품 19종(다이아 충전 6종, 스타터 팩, 영구 광고 제거권, 골드·프리미엄 패스, 프리미엄 업그레이드, 한정팩·돌파 기념팩, 패스 단계 즉시 해금, 모험가의 축복 30일 정기 구독)은 <strong>Google Play Billing</strong>을 통해 결제됩니다.</p>
 <ul>
   <li>결제 수단(카드·계좌 등) 정보는 Google Play가 직접 처리하며, <strong>개발자는 결제 수단 정보를 받거나 보관하지 않습니다</strong>.</li>
-  <li>개발자는 Google Play가 제공하는 <strong>주문 번호·구매 토큰·상품 ID·구매 시각</strong>만 앱 내부에서 확인해 상품을 지급하고, 그 기록을 기기 저장소에 남깁니다.</li>
+  <li>개발자는 Google Play가 제공하는 <strong>구매 토큰·상품 ID·구매 시각</strong>만 앱 내부에서 확인해 상품을 지급하고, 그 기록을 기기 저장소에 남깁니다.</li>
   <li>정기 구독(모험가의 축복 30일)은 Google Play 계정의 구독 메뉴에서 언제든 해지·관리할 수 있으며, 해지하면 다음 갱신이 중지됩니다.</li>
   <li>환불·취소는 Google Play 고객 지원(<a href="https://support.google.com/googleplay" target="_blank" rel="noopener">support.google.com/googleplay</a>)을 통해 요청합니다.</li>
 </ul>
 
-<h2>6. 선택적 계정 연동 · Firebase (현재 미사용)</h2>
-<p>게임은 향후 업데이트로 <strong>선택적 Google 로그인 / Firebase 연동</strong>(세이브·구매 내역 백업, 선택적 온라인 랭킹)을 추가할 수 있습니다. 현재 v0.5.11 빌드에는 Firebase Auth·Firestore 등 외부 서버 연동이 <strong>연결되어 있지 않으며</strong>, 앱 내 [계정 · 복원] 화면의 계정 연동은 기기 저장소에만 기록되는 데모 방식입니다.</p>
-<p>향후 Firebase 연동을 도입하는 경우, 어떤 정보(예: Google 계정 이메일·익명 사용자 ID·게임 진행 요약)가 Google Firebase로 전송되는지와 거부·삭제 방법을 본 방침을 개정해 사전에 안내 드립니다. 연동은 이용자가 직접 선택하는 경우에만 동작합니다.</p>
+<h2>6. 온라인 연동 — Google Firebase Firestore(공지·쿠폰·우편·점검 안내)</h2>
+<p>게임은 운영 공지·패치노트, 전체 우편, 쿠폰, 점검·최소 버전 설정을 받아 오기 위해 Google LLC의 <strong>Google Firebase Firestore</strong>에 접속합니다. 앱이 시작될 때, 앱이 화면에 표시된 동안 약 90초마다, 쿠폰 코드를 입력했을 때, 설정 화면의 <strong>[다시 확인]</strong>을 눌렀을 때 요청하며, 연결에 실패하면 5분 뒤 다시 시도합니다(연결되지 않아도 게임은 오프라인으로 계속 동작합니다).</p>
+<div class="tablewrap">
+<table>
+  <tr><th>구분</th><th>내용</th></tr>
+  <tr>
+    <td>받아 오는 정보(읽기)</td>
+    <td>운영 콘솔에 공개된 공지사항·패치노트, 전체 우편(제목·보상 내용), 점검 여부·최소 버전 안내, 이용자가 입력한 쿠폰 코드의 유효성·보상·사용 한도</td>
+  </tr>
+  <tr>
+    <td>보내는 정보(쓰기)</td>
+    <td>이용자가 쿠폰을 사용하면 그 <strong>쿠폰 코드</strong>와 해당 쿠폰의 사용 횟수 +1(사용 한도 관리를 위해 운영 콘솔의 쿠폰 문서에 기록)만 보냅니다.</td>
+  </tr>
+  <tr>
+    <td>보내지 않는 정보</td>
+    <td>이름·이메일·전화번호 등 신원 정보, Google 계정, 기기 ID·광고 ID, 게임 진행 정보·구매 내역은 Firestore로 보내지 않습니다. 게임은 Firebase Auth·익명 인증을 사용하지 않으며, 이 요청에는 이용자를 식별할 수 있는 값이 포함되지 않습니다.</td>
+  </tr>
+  <tr>
+    <td>처리 주체·통신</td>
+    <td>Google LLC가 운영하는 Firebase Firestore(개발자가 사용하는 Firebase 프로젝트)에서 처리·저장됩니다. 요청은 HTTPS(TLS)로 암호화되어 전송되며, 통신 과정에서 접속 기기의 IP 주소가 Google에 전달됩니다.</td>
+  </tr>
+  <tr>
+    <td>Google 로그인·클라우드 세이브</td>
+    <td>현재 버전에는 Google 로그인(Firebase Auth)·클라우드 세이브·온라인 랭킹·실시간 채팅 서버가 연결되어 있지 않습니다. 게임 내 [계정 · 복원]의 'Google로 계속하기'는 아직 계정 정보를 전송하지 않는 안내 상태이고, 계정 연동은 기기 저장소에만 기록되는 로컬 방식입니다. 향후 실제 계정 연동을 도입하면 어떤 정보가 전송되는지와 거부·삭제 방법을 본 방침을 개정해 사전에 안내 드립니다.</td>
+  </tr>
+</table>
+</div>
+<p>Firebase가 처리하는 정보의 자세한 내용은 Google 개인정보처리방침(<a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener">https://policies.google.com/privacy?hl=ko</a>)과 Firebase 데이터 처리 안내(<a href="https://firebase.google.com/terms/firebase-data-processing-terms" target="_blank" rel="noopener">https://firebase.google.com/terms/firebase-data-processing-terms</a>)를 따릅니다.</p>
 
 <h2>7. 이용자의 권리와 데이터 삭제 방법</h2>
 <ul>
-  <li><strong>게임 내 초기화</strong>: 게임 → 설정 → 데이터 초기화(또는 계정 · 복원)에서 기기에 저장된 모든 게임 기록을 즉시 삭제할 수 있습니다.</li>
+  <li><strong>게임 데이터 삭제</strong>: 현재 버전에는 게임 안의 데이터 초기화 버튼이 없습니다. 기기 설정 → 애플리케이션 → 픽셀 여명 → 저장공간 → <strong>데이터 삭제</strong>(또는 앱 삭제)로 기기에 저장된 모든 게임 기록·설정을 즉시 삭제할 수 있습니다.</li>
   <li><strong>앱 삭제</strong>: 기기에서 앱을 삭제하면 앱이 저장한 데이터(세이브·설정·영수증 기록)도 함께 삭제됩니다. 다만 Google Play 구매 내역은 Google 계정에 남으며, 같은 Google 계정으로 재설치 후 [구매 내역 복원]으로 영구 상품 권리를 되살릴 수 있습니다.</li>
   <li><strong>광고 ID</strong>: Android 설정에서 광고 ID를 재설정하거나 맞춤 광고를 해제할 수 있습니다.</li>
   <li><strong>문의</strong>: 그 밖의 요청은 아래 문의처로 보내 주시면 지체 없이 안내해 드립니다.</li>
 </ul>
 
 <h2>8. 개인정보의 보관 및 파기</h2>
-<p>개발자는 개인정보를 수집·보관하지 않으므로 파기할 개인정보가 없습니다. 기기에 저장된 게임 기록은 이용자가 앱을 삭제하거나 게임 내 초기화를 하는 시점에 파기됩니다. 광고·결제 관련 정보의 보관·파기는 Google의 개인정보처리방침을 따릅니다.</p>
+<p>개발자는 개인정보를 수집·보관하지 않으므로 파기할 개인정보가 없습니다. 기기에 저장된 게임 기록은 이용자가 앱 데이터를 삭제하거나 앱을 삭제하는 시점에 파기됩니다. Firestore에 있는 공지·우편·쿠폰·점검 설정은 운영 콘텐츠이며 개인정보가 아닙니다. 광고·결제·Firebase 관련 정보의 보관·파기는 Google의 개인정보처리방침을 따릅니다.</p>
 
 <h2>9. 아동의 개인정보</h2>
 <p>게임은 만 13세 미만 아동을 주 대상으로 하지 않으며, 어떤 이용자로부터도 이름·연락처 같은 개인정보를 입력받지 않습니다. 보호자가 아동의 게임 데이터 삭제를 원하면 앱 삭제 또는 아래 문의처로 요청해 주세요.</p>
 
 <h2>10. 개인정보의 안전성 확보 조치</h2>
-<p>개발자 서버가 없어 개인정보가 개발자에게 전송되는 구간이 없습니다. 광고·결제 요청은 HTTPS로 암호화되어 Google 서비스와 통신합니다. 기기에 저장되는 게임 기록은 운영체제의 앱 데이터 보호 정책을 따릅니다.</p>
+<p>개발자가 운영하는 서버가 없어 개인정보가 개발자에게 전송되는 구간이 없습니다. 광고·결제·공지·쿠폰 조회 요청은 HTTPS로 암호화되어 Google 서비스와 통신하며, 운영 콘솔 문서의 수정 권한은 운영자에게만 있습니다. 기기에 저장되는 게임 기록은 운영체제의 앱 데이터 보호 정책을 따릅니다.</p>
 
 <h2>11. 방침의 변경</h2>
 <p>본 방침이 변경되는 경우, 변경 사유와 내용을 본 페이지에 게시하고 시행일 7일 전부터 알려 드립니다. 수집 항목 추가·광고/결제 서비스 변경 같은 중요한 변경은 30일 전에 앱 내 공지로 안내합니다.</p>
@@ -128,7 +154,7 @@
 
 <footer>
   본 개인정보처리방침은 대한민국 「개인정보 보호법」, 「전기통신사업법」 및 Google Play 정책을 기준으로 작성되었습니다.<br>
-  시행일: 2026년 12월 22일
+  시행일: 2026년 12월 23일 · 최종 개정일: 2026년 12월 23일 (온라인 연동(Firestore)·광고·계정 상태 최신화)
 </footer>
 </div>
 </body>
