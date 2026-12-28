@@ -49,7 +49,7 @@
 <div class="wrap">
 <header>
   <h1>현장 반장·차장 프로 계산기 개인정보처리방침</h1>
-  <p class="sub">시행일: 2026년 12월 20일 · 최종 개정일: 2026년 12월 20일</p>
+  <p class="sub">시행일: 2026년 12월 28일 · 최종 개정일: 2026년 12월 28일</p>
   <p class="sub">서비스명: 현장 반장·차장 프로 계산기 (Android) · 제공자: 이봉위</p>
 </header>
 
@@ -67,13 +67,14 @@
   <li>GPS 위치, 연락처, 사진·파일, 통화·문자 기록, 마이크·카메라</li>
   <li>카드 번호·계좌 번호 등 결제 수단 정보 (인앱 결제는 Google Play가 처리하며 개발자는 결제 수단 정보를 받지 않습니다 — 4항)</li>
 </ul>
-<p>앱은 다음 권한만 사용합니다.</p>
+<p>앱이 선언하는 권한은 다음과 같습니다.</p>
 <ul>
   <li><code>INTERNET</code> · <code>ACCESS_NETWORK_STATE</code> — ① <strong>광고(AdMob)를 불러오는 용도</strong>, ② 이용자가 선택한 경우에 한해 <strong>본인 Google Drive에 백업하고 복원하는 용도</strong></li>
   <li><code>com.android.vending.BILLING</code> — <strong>Google Play 결제(광고 제거 PRO)</strong>를 조회·구매·복원하는 용도</li>
   <li><code>WRITE_EXTERNAL_STORAGE</code>(Android 9 이하에서만) — 현장 장부를 <strong>CSV 파일</strong>로 내보내 기기의 다운로드 폴더에 저장하는 용도. Android 10 이상에서는 이 권한 없이 저장합니다.</li>
+  <li>앱에 포함된 <strong>Google Mobile Ads SDK</strong>가 광고 제공을 위해 빌드 시 자동으로 병합·선언하는 권한 — <code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>. 모두 앱이 따로 권한 창을 띄우지 않는 일반 권한이며, 앱 코드가 직접 요청하지는 않습니다(광고 처리 범위는 아래 3항).</li>
 </ul>
-<p>그 밖의 다른 권한은 요청하지 않으며, 앱 자체의 계산·기록 기능은 네트워크 없이 동작합니다.</p>
+<p>그 밖의 위치·연락처·사진·저장공간(Android 10 이상)·전화·문자·마이크 권한은 요청하지 않으며, 앱 자체의 계산·기록 기능은 네트워크 없이 동작합니다.</p>
 
 <h2>2. 기기 안에만 저장되는 정보</h2>
 <p>앱을 사용하기 위해 아래 정보가 이용자 기기 안의 앱 저장소(<code>localStorage</code>)에 저장됩니다. 이 정보는 <strong>Google Drive 백업·복원 기능을 이용자가 직접 사용하지 않는 한 기기를 떠나지 않으며</strong>, 개발자나 제3자가 열람할 수 없습니다. 앱은 이 정보를 광고 목적을 포함한 어떤 목적으로도 외부에 전송하지 않습니다. (Google Drive 백업을 사용하는 경우의 전송·저장은 아래 5항에서 설명합니다.)</p>
@@ -153,7 +154,7 @@
   <li><strong>기기 설정</strong>: Android <em>설정 → Google → 광고</em>에서 <strong>광고 ID 삭제</strong>를 선택하거나 <strong>맞춤형 광고 선택 해제</strong>를 켜면 맞춤형 광고에 광고 ID가 사용되지 않습니다.</li>
   <li><strong>온라인 설정</strong>: <a href="https://adssettings.google.com" target="_blank" rel="noopener">https://adssettings.google.com</a> 에서 Google 계정의 광고 설정을 바꿀 수 있습니다.</li>
   <li>맞춤형 광고를 거부하더라도 앱의 모든 기록·계산 기능은 그대로 사용할 수 있으며, 이 경우 <strong>비맞춤형 광고</strong>가 표시됩니다.</li>
-  <li>유럽경제지역(EEA)·영국 등에서 접속하는 경우, 관련 법령에 따라 Google의 동의 메시지(Google UMP)가 먼저 표시될 수 있습니다.</li>
+  <li><strong>유럽경제지역(EEA)·영국 등에 배포하는 경우</strong>: 관련 법령에 따라 광고에 대한 동의를 먼저 받아야 합니다. 다만 현재 앱(v1.3)에는 Google UMP(개인정보 보호 및 메시지) 동의 메시지가 적용되어 있지 않아 EEA·영국 등에서도 별도의 동의 팝업이 표시되지 않습니다. EEA·영국 등으로 배포하기 전에 UMP 동의 메시지를 도입하고 본 방침을 개정합니다.</li>
 </ul>
 
 <h2>4. Google Play 결제(광고 제거 PRO)</h2>
@@ -276,7 +277,7 @@
 
 <footer>
   본 개인정보처리방침은 대한민국 「개인정보 보호법」, Google Play 정책, Google AdMob 광고 안내, Google Play 결제 정책 및 Google Drive API 약관을 기준으로 작성되었습니다.<br>
-  시행일: 2026년 12월 20일 · 최종 개정일: 2026년 12월 20일
+  시행일: 2026년 12월 28일 · 최종 개정일: 2026년 12월 28일
 </footer>
 </div>
 </body>
