@@ -49,7 +49,7 @@
 <div class="wrap">
 <header>
   <h1>총무 회비장부 개인정보처리방침</h1>
-  <p class="sub">시행일: 2026년 12월 20일 · 최종 개정일: 2026년 12월 20일</p>
+  <p class="sub">시행일: 2026년 12월 28일 · 최종 개정일: 2026년 12월 28일</p>
   <p class="sub">서비스명: 총무 회비장부 (Android · <code>com.bongwi.clubledger</code>) · 제공자: 이봉위</p>
 </header>
 
@@ -76,7 +76,7 @@
   <li><code>POST_NOTIFICATIONS</code> — Android 13 이상에서 ① <strong>매월 회비 납부일 오전 9시 납부일 알림</strong>, ② <strong>팀원 변경 알림</strong>을 표시하는 용도(6항)</li>
   <li><code>RECEIVE_BOOT_COMPLETED</code> — 재부팅·앱 업데이트·날짜/시간대 변경 뒤 납부일 알림을 다시 예약하는 용도</li>
   <li><code>WRITE_EXTERNAL_STORAGE</code>(Android 9 이하에서만) — 결산서 이미지(PNG)·엑셀(<code>.xls</code>)·CSV·JSON 백업 파일을 기기의 다운로드 폴더에 저장하는 용도. Android 10 이상에서는 이 권한 없이 저장합니다(9항).</li>
-  <li>광고 SDK(Google Mobile Ads SDK·AdMob)와 백그라운드 작업 라이브러리(Android WorkManager)가 함께 포함하는 권한 — <code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>·<code>ACCESS_ADSERVICES_ATTRIBUTION</code>·<code>ACCESS_ADSERVICES_TOPICS</code>(광고 ID·광고 서비스 이용), <code>WAKE_LOCK</code>·<code>FOREGROUND_SERVICE</code>(팀원 변경 알림 확인 작업이 실행되는 동안 기기 절전 방지·작업 실행)</li>
+  <li>앱에 포함된 <strong>광고 SDK(Google Mobile Ads SDK·AdMob)</strong>와 백그라운드 작업 라이브러리(Android WorkManager)가 빌드 시 자동으로 병합·선언하는 권한 — <code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>·<code>ACCESS_ADSERVICES_ATTRIBUTION</code>·<code>ACCESS_ADSERVICES_TOPICS</code>(광고 ID·광고 서비스 이용), <code>WAKE_LOCK</code>·<code>FOREGROUND_SERVICE</code>(팀원 변경 알림 확인 작업이 실행되는 동안 기기 절전 방지·작업 실행). 모두 앱이 따로 권한 창을 띄우지 않는 일반 권한이며, 앱 코드가 직접 요청하지는 않습니다(광고 처리 범위는 아래 7항).</li>
 </ul>
 <p>문자 보내기는 앱이 문자를 직접 보내거나 읽는 권한 없이, 기기의 기본 문자 앱을 받는 사람과 내용이 채워진 상태로 여는 방식으로만 동작합니다(9항). 그 밖의 다른 권한은 요청하지 않으며, 앱의 기록·장부 기능은 네트워크 없이 동작합니다.</p>
 
@@ -304,7 +304,7 @@
   <li><strong>기기 설정</strong>: Android <em>설정 → Google → 광고</em>에서 <strong>광고 ID 삭제</strong>를 선택하거나 <strong>맞춤형 광고 선택 해제</strong>를 켜면 맞춤형 광고에 광고 ID가 사용되지 않습니다.</li>
   <li><strong>온라인 설정</strong>: <a href="https://adssettings.google.com" target="_blank" rel="noopener">https://adssettings.google.com</a> 에서 Google 계정의 광고 설정을 바꿀 수 있습니다.</li>
   <li>맞춤형 광고를 거부하더라도 앱의 모든 기록·장부 기능은 그대로 사용할 수 있으며, 이 경우 <strong>비맞춤형 광고</strong>가 표시됩니다.</li>
-  <li>유럽경제지역(EEA)·영국 등에서 접속하는 경우, 관련 법령에 따라 Google의 동의 메시지(Google UMP)가 먼저 표시될 수 있습니다.</li>
+  <li><strong>유럽경제지역(EEA)·영국 등에 배포하는 경우</strong>: 관련 법령에 따라 광고에 대한 동의를 먼저 받아야 합니다. 다만 현재 앱(v1.10)에는 Google UMP(개인정보 보호 및 메시지) 동의 메시지가 적용되어 있지 않아 EEA·영국 등에서도 별도의 동의 팝업이 표시되지 않습니다. EEA·영국 등으로 배포하기 전에 UMP 동의 메시지를 도입하고 본 방침을 개정합니다.</li>
 </ul>
 
 <h2>8. Google Play 결제(PRO — 광고 제거)</h2>
@@ -393,7 +393,7 @@
 
 <footer>
   본 개인정보처리방침은 대한민국 「개인정보 보호법」, Google Play 정책, Google AdMob 광고 안내, Google Play 결제 정책, Google Drive API 약관 및 Google Firebase 약관을 기준으로 작성되었습니다.<br>
-  시행일: 2026년 12월 20일 · 최종 개정일: 2026년 12월 20일
+  시행일: 2026년 12월 28일 · 최종 개정일: 2026년 12월 28일
 </footer>
 </div>
 </body>
