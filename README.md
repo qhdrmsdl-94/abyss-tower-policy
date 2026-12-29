@@ -89,3 +89,11 @@ GitHub Pages 게시 소스는 **`gh-pages` 브랜치 / (root)** 입니다. `gh-p
 - `bungbungloop/index.html` — 폴더 주소(https://qhdrmsdl-94.github.io/abyss-tower-policy/bungbungloop/)용, 같은 내용
 - 원본: `bungbung-loop/store-prep/privacy.html` (시행일 2026-12-29 · 적용 빌드 v0.5.9 (versionCode 6) · 제공자 이봉위 · 문의 dkrlwmf123@gmail.com)
 - 내용: 기기 내 저장(localStorage) · 회원가입·개발자 서버 없음 · Google AdMob 광고(홈 하단 배너 + 선택형 보상형 6곳: 다이아 +20·2배속 10분·슬롯 확장·부스터·입장권·이어하기, 전면·앱 오프닝 없음) · 인앱 결제 없음 · Google Play Billing 미연동 (앱 `com.bongwi.bungbungloop`)
+
+## 몽글도쿠 개인정보처리방침 (2026-12-29 추가)
+
+- 게시 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/mongledoku/privacy-policy.html
+- 짧은 주소: https://qhdrmsdl-94.github.io/abyss-tower-policy/mongledoku-privacy-policy.html
+- `mongledoku/index.html` — 폴더 주소(https://qhdrmsdl-94.github.io/abyss-tower-policy/mongledoku/)용, 같은 내용
+- 원본: `mongle-puzzle/store-prep/privacy.html` (시행일 2026-12-29 · 적용 빌드 v0.8.6 (versionCode 4) · 제공자 이봉위 · 문의 dkrlwmf123@gmail.com)
+- 내용: 기기 내 저장(localStorage `monglePuzzle_v1`) · 회원가입·개발자 서버 없음 · Google AdMob 광고(홈·도감 하단 배너 + 선택형 보상형 4곳: 무료 간식 +60·무료 힌트·광고 보고 이어하기·하트 충전, 전면·앱 오프닝 없음) · 인앱 결제 없음(모의 구매 2 SKU 미리보기) · UMP 미연결 (앱 `com.bongwi.mongledoku`)
